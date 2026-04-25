@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cybersecurity Portfolio</title>
+    <style>
+        body { background-color: #0d1117; color: #c9d1d9; font-family: 'Segoe UI', sans-serif; padding: 50px; }
+        .container { max-width: 800px; margin: auto; }
+        h1 { color: #58a6ff; border-bottom: 1px solid #30363d; padding-bottom: 10px; }
+        .card { background: #161b22; padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #30363d; }
+        .tag { background: #238636; color: white; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Cybersecurity Professional Portfolio</h1>
+        <div class="card">
+            <h3>About Me</h3>
+            <p>Aspiring Cybersecurity Professional focused on SOC analysis and incident response.</p>
+        </div>
+        
+        <div class="card">
+            <h3>Certifications</h3>
+            <ul>
+                <li>Google Cybersecurity Professional</li>
+                <li>Cisco Junior Cybersecurity Analyst</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Labs & Projects</h3>
+            <p><span class="tag">Python</span> Automation Script - Automated ping check tool.</p>
+            <p><span class="tag">Labs</span> TryHackMe & HTB Write-ups.</p>
+        </div>
+    </div>
+</body>
+</html>
